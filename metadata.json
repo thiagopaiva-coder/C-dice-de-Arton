@@ -1,0 +1,6 @@
+{
+  "name": "Códice de Arton",
+  "description": "O segundo cérebro de qualquer mesa de Tormenta20. Acervo pesquisável, criador de fichas inteligente com validação e gerenciamento de campanhas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
